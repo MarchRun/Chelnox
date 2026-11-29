@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Project One",
+    "shortDescription": "Short placeholder description of the first demo project.",
+    "responsibilities": "Placeholder responsibilities for this demo project.",
+    "role": "Developer",
+    "timeline": "Jan 2024 - Mar 2024",
+    "contributor": "Contributor Name",
+    "image": "",
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "sourceUrl": "",
+    "sourceLabel": "",
+    "accessUrl": "",
+    "accessLabel": "",
+    "downloadUrl": "",
+    "downloadLabel": "",
+    "gallery": []
+  },
+  {
+    "id": 2,
+    "title": "Project Two",
+    "shortDescription": "Short placeholder description of the second demo project.",
+    "responsibilities": "Placeholder responsibilities for this demo project.",
+    "role": "Frontend Developer",
+    "timeline": "Apr 2024 - Jun 2024",
+    "contributor": "Contributor Name",
+    "image": "",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "sourceUrl": "",
+    "sourceLabel": "",
+    "accessUrl": "",
+    "accessLabel": "",
+    "downloadUrl": "",
+    "downloadLabel": "",
+    "gallery": []
+  },
+  {
+    "id": 3,
+    "title": "Project Three",
+    "shortDescription": "Short placeholder description of the third demo project.",
+    "responsibilities": "Placeholder responsibilities for this demo project.",
+    "role": "Backend Developer",
+    "timeline": "Jul 2024 - Sep 2024",
+    "contributor": "Contributor Name",
+    "image": "",
+    "techStack": [
+      "Node.js",
+      "PostgreSQL",
+      "Next.js"
+    ],
+    "sourceUrl": "",
+    "sourceLabel": "",
+    "accessUrl": "",
+    "accessLabel": "",
+    "downloadUrl": "",
+    "downloadLabel": "",
+    "gallery": []
+  }
+]
